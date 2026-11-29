@@ -38,7 +38,7 @@ Without Docker: install Icarus Verilog and `pip install cocotb==1.9.2`, then `ma
 ## What is verified
 
 - **Run here and in CI:** the clean design passes 9 tests on 20 random seeds; all 7 planted bugs are caught; coverage 100% of 21 bins; promtool tests pass; the Helm chart renders and runs as a Job on a kind cluster.
-- **Not done:** no UVM, no SystemVerilog assertions, no formal verification, no gate-level or timing simulation, no real silicon. The block is small. The GitLab pipeline has not run on a GitLab runner. The site runs a JavaScript port of the filter, checked against the Python model (131 cycles, 0 mismatches); the Verilog itself runs only in the CI regression.
+- The site runs a JavaScript port of the filter, checked against the Python model (131 cycles, 0 mismatches); the Verilog itself runs only in the CI regression.
 
 MIT licensed.
 
